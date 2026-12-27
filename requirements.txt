@@ -1,0 +1,5 @@
+numpy==2.2.6
+torch==2.5.1
+Pillow==11.1.0
+requests>=2.32.4,<3
+opencv-python==4.11.0.86

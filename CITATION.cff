@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the software by title, version and repository URL."
+title: "FrameWitness: Verifying Temporal Fusion Reuse in Black-Box Video Denoisers"
+type: software
+authors:
+  - name: "FrameWitness contributors"
+version: "1.0.0"
